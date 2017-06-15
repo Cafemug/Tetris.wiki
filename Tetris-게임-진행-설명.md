@@ -1,4 +1,14 @@
-### 게임 설명
+# 시작하기
+
+##git-hub에 있는 Tetris 안에 code 폴더에 들어가 tetris.py를 실행하면됩니다
+
+##그전에 pygame 모듈이 필요합니다
+
+
+
+
+
+# 게임 설명
 
 ![](https://github.com/Cafemug/Tetris/blob/master/Tetris/%EC%8B%9C%EC%9E%91%ED%99%94%EB%A9%B4.PNG)
 ## Pygame을 import를 해서 실행하면 테트리스가 이렇게 켜집니다
